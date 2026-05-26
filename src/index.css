@@ -1,0 +1,43 @@
+:root {
+  --ink: #d9e3ee;
+  --paper: #f6fbff;
+  --tether: #40dc87;
+  --red: #d52b1e;
+  --gold: #dab052;
+  --display: "Avenir Next", "Trebuchet MS", sans-serif;
+  --body: "IBM Plex Sans", "Avenir Next", sans-serif;
+
+  font-family: var(--body);
+  color: var(--ink);
+  background: #03070f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #03070f;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+button,
+a,
+summary {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
